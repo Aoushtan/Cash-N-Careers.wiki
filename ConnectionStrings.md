@@ -5,6 +5,8 @@ Connection strings are used to connect to a database server.  In order to mainta
 # Example Connection String
 
 For this project, the following connection string was used:
+```
 "Data Source=IP ADDRESS,PORT;Network=DBMSSOCN;Initial Catalog=DATABASE NAME;User ID=USERNAME;Password=PASSWORD"
+```
 
 All of the sensitive data has been removed, but the format is correct and will work for connecting to a Microsoft SQL server.  This connection string needs to be placed in each of the .aspx.cs files in order to connect to the database.
