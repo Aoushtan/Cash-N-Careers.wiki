@@ -41,5 +41,3 @@ Holds the information on Careers from the Bureau of Labor Statistics
 - Title (Holds the name of the career)
 - Level (Holds the required education level)
 - Pay Integer
-
-# Future Functionality
